@@ -1,0 +1,14 @@
+{
+  "name": "printflow/orderspool-for-woocommerce",
+  "description": "Visual thermal receipt and 4x6 packing slip designer with precision bulk printing for WooCommerce.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "PrintFlow\\": "includes/"
+    }
+  }
+}
